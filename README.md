@@ -1,9 +1,9 @@
-# AVR Auto-Fill Bottle System Using ATmega16 Microcontroller
+# AVR Auto-Fill Bottle System Using ATmega32A Microcontroller
 
-This project demonstrates an Automated Bottle Filling System using an AVR ATmega16 Microcontroller. It uses a keypad for quantity input, sensors for bottle detection, a DC motor for filling, and a 16x2 LCD for user interface.
+This project demonstrates an Automated Bottle Filling System using an AVR ATmega32A Microcontroller. It uses a keypad for quantity input, sensors for bottle detection, a DC motor for filling, and a 16x2 LCD for user interface.
 
 ## Project Description
-- Microcontroller: ATmega16 (AVR)
+- Microcontroller: ATmega32A (AVR)
 - Features:
   - Quantity selection via 4x4 Keypad (1-9 units)
   - Bottle presence detection using IR Sensor
@@ -13,7 +13,7 @@ This project demonstrates an Automated Bottle Filling System using an AVR ATmega
 - Application: Industrial Automation, Embedded Control Systems, Academic Projects.
 
 ## Hardware Requirements
-- ATmega16 Development Board
+- ATmega32A Development Board
 - 16x2 LCD (HD44780 Compatible)
 - 4x4 Matrix Keypad
 - IR Sensor Module (for bottle detection)
@@ -57,7 +57,7 @@ avr-auto-fill/
 ## Running the Simulation in Proteus
 ### Simulation Prerequisites:
 - Proteus component libraries:
-  - ATmega16 Microcontroller
+  - ATmega32 Microcontroller
   - HD44780 LCD (16x2)
   - 4x4 Keypad
   - IR Sensor Module
@@ -69,7 +69,7 @@ avr-auto-fill/
 2. Open the Provided Simulation File:
    - Navigate to `/simulation/` folder.
    - Open `project.pdsprj`.
-3. Load HEX File to ATmega16:
+3. Load HEX File to ATmega32A:
    - Double-click ATmega16 symbol.
    - In Program File field, browse and select the generated HEX file.
 4. Run Simulation:
