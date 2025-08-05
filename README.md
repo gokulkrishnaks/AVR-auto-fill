@@ -142,4 +142,4 @@ This project is licensed under the MIT License. You are free to use, modify, and
 - LCD displaying Filling Status
 
 ## Author
-Gokul Krishna K S
+GOKUL KRISHNA K S
